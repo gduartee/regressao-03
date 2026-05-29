@@ -3,10 +3,6 @@
 Resolução da lista de **Introdução à Estatística Computacional**
 sobre validação cruzada (k = 5) e modelos de regressão não linear.
 
-Tudo está em [`lista_validacao_cruzada.ipynb`](lista_validacao_cruzada.ipynb): código, saídas
-e as respostas escritas logo abaixo de cada questão. O notebook já vem executado, então o
-GitHub renderiza tabelas e gráficos direto na página.
-
 ## O que cada questão cobre
 
 1. Regressão linear com validação cruzada.

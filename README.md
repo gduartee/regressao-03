@@ -1,6 +1,6 @@
 # Lista de Exercícios — Validação Cruzada e Regressão Não Linear
 
-Resolução da lista de **Introdução à Estatística Computacional** (Sistemas de Informação — UESB)
+Resolução da lista de **Introdução à Estatística Computacional**
 sobre validação cruzada (k = 5) e modelos de regressão não linear.
 
 Tudo está em [`lista_validacao_cruzada.ipynb`](lista_validacao_cruzada.ipynb): código, saídas
